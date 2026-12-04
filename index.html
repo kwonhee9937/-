@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>케냐 사업 탐색 가이드북</title>
+<meta name="description" content="한국에서 케냐로 가져갈 아이템, 현지 비용, 출장 준비까지. 모든 수치에 출처를 단 10장 가이드북.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* VOICE 동네 생활 앱처럼 친근하고 담백한 판매 페이지
+   IDEA 중고거래 앱의 상품 상세 화면: 큰 상품 사진, 제목, 가격, 주황 버튼
+   PICTURE 가이드북 표지 목업(주황 표지 + 항로선)을 크게
+   COLOUR 흰 바탕, 먹 #212124, 주황 #FF6F0F, 회색 면 #F2F3F6
+   TYPE Pretendard 굵기 대비
+   LAYOUT 데스크톱: 표지 왼쪽, 상품 정보 오른쪽 / 모바일: 표지 위, 정보 아래, 하단 고정 구매 바 */
+:root{color-scheme:light;--o:#FF6F0F;--o-d:#E8600A;--o2:#FFF1E8;--ink:#212124;--sub:#868B94;--line:#EAEBEE;--gray:#F2F3F6;--ok:#1AA174;--warn:#C98600}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(20px,4vw)}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px}
+.logo i{width:22px;height:22px;border-radius:50%;background:var(--o);display:block}
+nav{display:flex;gap:22px;font-size:15px;color:#4D5159}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:52px;padding:0 26px;border-radius:8px;background:var(--o);color:#fff;font-weight:700;font-size:17px;border:0;cursor:pointer;white-space:nowrap;transition:background .15s}
+.btn:hover{background:var(--o-d)}
+.btn:focus-visible{outline:3px solid #FFC7A3;outline-offset:2px}
+.btn.sm{height:40px;padding:0 16px;font-size:15px}
+.btn.line{background:#fff;color:var(--ink);border:1px solid #D1D3D8}
+.btn.line:hover{background:var(--gray)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);padding-top:48px;padding-bottom:56px;align-items:center}
+.mock{background:var(--gray);border-radius:20px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;padding:9%}
+.book{width:70%;aspect-ratio:210/297;background:var(--o);border-radius:6px 12px 12px 6px;box-shadow:-6px 0 0 #D95A06 inset,0 18px 40px rgba(232,96,10,.28);padding:9% 9% 0;display:flex;flex-direction:column;color:#fff;overflow:hidden;transform:rotate(-3deg)}
+.book b{font-size:clamp(18px,2.6vw,28px);line-height:1.15;letter-spacing:-.02em}
+.book small{margin-top:8px;font-size:clamp(10px,1.1vw,12px);color:#FFE3D1;line-height:1.4}
+.book svg{margin-top:auto;width:100%;height:auto}
+.book .strip{background:#fff;margin:0 -12%;padding:6% 12%;color:var(--ink);font-size:clamp(8px,.9vw,10px)}
+.seller{display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px;font-size:14px;color:var(--sub)}
+.seller i{width:40px;height:40px;border-radius:50%;background:var(--o2);display:flex;align-items:center;justify-content:center;color:var(--o);font-style:normal;font-weight:800}
+.seller b{color:var(--ink);display:block;font-size:15px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.2;letter-spacing:-.02em;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.cat{font-size:14px;color:var(--sub);margin-bottom:14px}
+.price{font-size:24px;font-weight:800;margin:0 0 18px}
+.desc{color:#4D5159;margin:0 0 22px}
+.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:22px}
+.spec div{background:var(--gray);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--sub)}
+.spec b{display:block;color:var(--ink);font-size:18px}
+.cta{display:flex;gap:8px;flex-wrap:wrap}
+.cta .btn:first-child{flex:1}
+section{padding:56px 0;border-top:8px solid var(--gray)}
+h2{font-size:clamp(22px,3vw,28px);letter-spacing:-.02em;margin:0 0 6px;line-height:1.3}
+.sub{color:var(--sub);margin:0 0 26px}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.who div{border:1px solid var(--line);border-radius:16px;padding:20px}
+.who b{display:block;font-size:17px;margin-bottom:6px}
+.who p{margin:0;color:#4D5159;font-size:15px}
+.toc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.toc li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.toc span{flex:none;width:28px;height:28px;border-radius:50%;background:var(--o2);color:var(--o);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.toc b{display:block}
+.toc small{color:var(--sub);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.stats div{background:var(--gray);border-radius:16px;padding:20px}
+.stats b{display:block;font-size:clamp(26px,3.4vw,32px);color:var(--o);letter-spacing:-.02em;white-space:nowrap}
+.stats p{margin:4px 0 0;font-size:14px;color:#4D5159}
+.stats small{display:block;margin-top:8px;font-size:13px;color:var(--sub)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.how div{border-radius:16px;padding:20px;border:1px solid var(--line)}
+.tag{display:inline-block;border-radius:6px;padding:2px 8px;font-size:13px;font-weight:700;margin-bottom:8px}
+.t-ok{background:#E3F6EF;color:var(--ok)}.t-w{background:#FFF5DB;color:var(--warn)}.t-n{background:#F0F1F4;color:#7A7E87}
+.how p{margin:0;font-size:15px;color:#4D5159}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--sub);font-weight:400;font-size:22px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 18px;color:#4D5159}
+.final{background:var(--o2);border-top:0;text-align:center}
+.final h2{margin-bottom:10px}
+footer{padding:32px 0 110px;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+footer p{margin:0 0 6px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding:12px max(16px,4vw) calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar .p{font-weight:800;font-size:18px}
+.bar .p small{display:block;font-weight:400;font-size:12px;color:var(--sub)}
+@media(min-width:861px){.bar{display:none}footer{padding-bottom:40px}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-top:20px}nav{display:none}.who,.how{grid-template-columns:1fr}.toc{grid-template-columns:1fr}}
+@media(max-width:480px){.spec{grid-template-columns:1fr 1fr 1fr}.spec b{font-size:16px}.cta .btn.line{display:none}}
+@media(prefers-reduced-motion:no-preference){.book{transition:transform .4s ease}.mock:hover .book{transform:rotate(0deg) translateY(-4px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><i></i>케냐 가이드북</a>
+  <nav><a href="#toc">목차</a><a href="#preview">미리보기</a><a href="#method">정보 원칙</a><a href="#faq">자주 묻는 질문</a></nav>
+  <a class="btn sm buy" href="#">구매하기</a>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div class="mock" aria-hidden="true">
+    <div class="book">
+      <b>케냐 사업<br>탐색 가이드북</b>
+      <small>품목·비용·출장 준비 10장</small>
+      <svg viewBox="0 0 600 300"><path d="M40 230 C 180 60, 380 40, 560 200" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="3 16" stroke-linecap="round"/><circle cx="40" cy="230" r="16" fill="#fff"/><circle cx="300" cy="92" r="12" fill="#FFE3D1"/><circle cx="560" cy="200" r="24" fill="#fff"/><circle cx="560" cy="200" r="10" fill="#FF6F0F"/></svg>
+      <div class="strip">조사 기준일 2026.12.4</div>
+    </div>
+  </div>
+  <div>
+    <div class="seller"><i>K</i><div><b>케냐 출장 준비 노트</b>2027년 1월 나이로비 출장을 준비하며 조사한 자료</div></div>
+    <h1>케냐 사업 탐색 가이드북</h1>
+    <div class="cat">전자책 · PDF · A4 10쪽</div>
+    <p class="price" id="price"></p>
+    <p class="desc">한국에서 무엇을 가져가고, 현지에서 무엇을 할 수 있을까요? 케냐로 가져갈 아이템 6가지의 장단점, 현지 사업 비용, 비행기 예약, 예산 짜는 순서까지 한 권에 담았습니다. 모든 수치에 출처 링크와 확실성 표시를 달았습니다.</p>
+    <div class="spec">
+      <div><b>6개</b>아이템 비교</div>
+      <div><b>10쪽</b>A4 PDF</div>
+      <div><b>3단계</b>확실성 표시</div>
+    </div>
+    <div class="cta"><a class="btn buy" href="#">구매하고 다운로드</a><a class="btn line" href="#toc">목차 보기</a></div>
+  </div>
+</div>
+
+<section><div class="wrap">
+  <h2>이런 분께 필요해요</h2>
+  <p class="sub">케냐가 처음이고, 출장 전에 무엇을 확인해야 할지 막막한 분</p>
+  <div class="who">
+    <div><b>아프리카 사업을 고민하는 분</b><p>왜 케냐인지, 어떤 품목이 유망하고 어떤 품목은 피해야 하는지 숫자로 비교해요.</p></div>
+    <div><b>K-뷰티·K-푸드 수출을 검토하는 분</b><p>현지 판매가, 금지 성분, 선적 전 검사(PVoC) 같은 규제를 먼저 짚어요.</p></div>
+    <div><b>첫 케냐 출장을 앞둔 분</b><p>항공 노선, eTA, 황열 접종, 예산 순서, 현지 주소록까지 한 번에 준비해요.</p></div>
+  </div>
+</div></section>
+
+<section id="toc"><div class="wrap">
+  <h2>목차</h2>
+  <p class="sub">한 장에 한 주제, 총 10장</p>
+  <ol class="toc" id="toclist"></ol>
+</div></section>
+
+<section id="preview"><div class="wrap">
+  <h2>미리보기: 왜 케냐인가</h2>
+  <p class="sub">3장에 실린 숫자 일부예요. 책에서는 출처와 함께 기회와 위험을 나눠 설명해요.</p>
+  <div class="stats">
+    <div><b>약 5,750만</b><p>2025년 인구</p><small>UNFPA</small></div>
+    <div><b>약 20세</b><p>중위 연령, 35세 미만이 75% 이상</p><small>국가인구개발위원회 인용</small></div>
+    <div><b>4,000만</b><p>M-Pesa 월간 활성 이용자</p><small>Safaricom, 2026년 3월</small></div>
+    <div><b>4.3%</b><p>2026년 성장률 전망 (4.9%에서 하향)</p><small>세계은행, 2026년 7월</small></div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>정보를 다루는 원칙</h2>
+  <p class="sub">모르는 것은 모른다고 적었어요. 모든 정보에 세 가지 표시 중 하나를 달았어요.</p>
+  <div class="how">
+    <div><span class="tag t-ok">확인</span><p>공식 기관 사이트이거나 출처 두 곳 이상이 일치하는 정보</p></div>
+    <div><span class="tag t-w">불확실</span><p>출처가 하나뿐이거나 오래됐거나, 출처끼리 수치가 다른 정보</p></div>
+    <div><span class="tag t-n">미확인</span><p>찾지 못한 정보. 어디에 물어봐야 하는지 함께 적었어요</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>현지에 직접 가서 조사한 내용인가요?</summary><p>아니요. 2026년 12월 4일 기준 웹 공개 자료(정부·기관 사이트, 언론, 판매 페이지 등)를 모아 정리한 출장 전 조사 자료예요. 현지 실측값은 들어 있지 않아요.</p></details>
+  <details><summary>가격과 세율은 지금도 맞나요?</summary><p>조사 기준일의 값이에요. 운임·세율·수수료는 자주 바뀌고, 일부는 출처끼리 수치가 달라요. 계약이나 통관 전에는 책에 적힌 기관에 꼭 다시 확인해 주세요.</p></details>
+  <details><summary>어떤 형식으로 받나요?</summary><p>A4 10쪽 PDF 파일이에요. 출처 링크를 눌러 원문을 바로 열 수 있어요.</p></details>
+  <details><summary>케냐 실링을 원화로 바꿔 놓았나요?</summary><p>아니요. 환율은 조사하지 않아 케냐 실링(KES) 그대로 실었어요. 원화 비교는 그날 환율로 직접 계산해 주세요.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2>케냐 출장, 막막함부터 줄여 보세요</h2>
+  <p class="sub">아이템 비교부터 예산 순서까지 10장으로 정리했어요.</p>
+  <a class="btn buy" href="#">구매하고 다운로드</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>케냐 사업 탐색 가이드북 · 조사 기준일 2026년 12월 4일</p>
+  <p>이 책은 공개 자료를 정리한 참고서이며, 이를 이용해 생긴 결과에 대해 저자는 책임을 지지 않습니다.</p>
+</div></footer>
+
+<div class="bar"><div class="p" id="barprice"></div><a class="btn buy" href="#">구매하기</a></div>
+
+<script>
+{
+  /* 판매 설정: 아래 두 값만 바꾸면 됩니다.
+     BUY_URL  결제 후 PDF를 전달하는 판매 페이지 주소 (예: 결제 플랫폼 상품 링크)
+              비워 두면 버튼을 눌렀을 때 '결제 준비 중' 안내가 뜹니다.
+     PRICE    표시할 가격 (예: '9,900원'). 비워 두면 가격 줄을 숨깁니다. */
+  const BUY_URL = '';
+  const PRICE = '9,900원';
+
+  const toc=[
+    ['표지','조사 기준일과 확실성 표시'],
+    ['이 책을 읽는 법','확인·불확실·미확인, 목차'],
+    ['왜 케냐인가','인구, 성장률, 모바일 결제, 위험 요인'],
+    ['아이템 한눈에 보기','무역 품목 6개 점수표와 제외 품목'],
+    ['아이템별 장단점 ①','K-뷰티, 중고 장비, K-푸드'],
+    ['아이템별 장단점 ②','농자재, 의료 소모품, 중고 의류'],
+    ['현지 사업과 운영 비용','온라인 숍, 수입 대행, 법인·체류허가'],
+    ['비행기 예약 방법','경유 노선 3가지, 소요 시간, 예약 순서'],
+    ['예산 짜는 순서','항공권부터 현지 비용까지 단계별 금액'],
+    ['현지 주소록과 체크리스트','기관·시장·쇼핑몰 주소, 현장 체크리스트']
+  ];
+  document.getElementById('toclist').innerHTML=toc.map(([t,s],i)=>`<li><span>${i+1}</span><div><b>${t}</b><small>${s}</small></div></li>`).join('');
+
+  const price=document.getElementById('price'),bar=document.getElementById('barprice');
+  if(PRICE){price.textContent=PRICE;bar.innerHTML='';bar.append(PRICE);const s=document.createElement('small');s.textContent='PDF · A4 10쪽';bar.append(s)}
+  else{price.remove();bar.textContent='PDF · A4 10쪽'}
+
+  for(const a of document.querySelectorAll('.buy')){
+    if(BUY_URL){a.href=BUY_URL;a.target='_blank';a.rel='noopener'}
+    else{a.href='#';a.addEventListener('click',e=>{e.preventDefault();alert('결제 페이지를 준비하고 있어요. 곧 열릴 예정입니다.')})}
+  }
+}
+</script>
+</body>
+</html>
